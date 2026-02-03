@@ -1,0 +1,136 @@
+code
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For Nicola ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #2b2d42, #8d99ae);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.45);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      max-width: 480px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      margin-top: 10px;
+    }
+
+    .signature {
+      margin-top: 20px;
+      font-style: italic;
+      opacity: 0.9;
+    }
+
+    button {
+      font-size: 1.1em;
+      padding: 12px 28px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    #yes {
+      background: #ffb3c1;
+      color: #2b2d42;
+    }
+
+    #yes2 {
+      background: #ff758f;
+      color: white;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hey Nicola 🤍</h1>
+
+    <p>
+      I know we’ve been a little off pace lately.<br><br>
+      I want you to know that I still want to be with you.
+      I’m truly sorry for the things that have gone wrong.<br><br>
+      Relationships aren’t perfect, and sometimes we focus too much
+      on the bad instead of looking forward to the good.
+      I believe there’s still so much good ahead for us.<br><br>
+      I might not have the money to do something big,
+      but this comes straight from my heart.
+    </p>
+
+    <h2>So… will you be my Valentine? ❤️</h2>
+
+    <button id="yes" onclick="sayYes()">Yes 💕</button>
+    <button id="yes2" onclick="sayYes()">Yes again 🥺</button>
+
+    <div class="signature">
+      From Monkey Boy, with love 🐒❤️
+    </div>
+  </div>
+
+  <script>
+    function sayYes() {
+      document.body.innerHTML = `
+        <div style="
+          display:flex;
+          flex-direction:column;
+          align-items:center;
+          justify-content:center;
+          height:100vh;
+          text-align:center;
+          color:white;
+          font-family:'Segoe UI', sans-serif;
+          background: linear-gradient(135deg, #ff4d6d, #c9184a);
+        ">
+          <h1 style="font-size:3em;">Thank you, my love ❤️</h1>
+          <p style="font-size:1.4em; max-width:520px;">
+            I promise to keep choosing you,
+            today and every day.
+          </p>
+          <p style="margin-top:20px; font-style:italic;">
+            — Monkey Boy 🐒
+          </p>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
